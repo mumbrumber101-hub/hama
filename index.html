@@ -499,6 +499,19 @@
             .diagram-container svg { width: 850px; max-width: none; }
         }
     </style>
+<script>
+if (new URLSearchParams(window.location.search).get('blogLinks') === 'teal') {
+  document.documentElement.classList.add('blog-links');
+}
+</script>
+<style>
+@media screen {
+  html.blog-links nav a[href] {
+    color: #43777B;
+    text-decoration: none;
+  }
+}
+</style>
 </head>
 <body>
 
